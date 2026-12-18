@@ -1,0 +1,61 @@
+# TubeTutor theme: violet accent, deep indigo sidebar, light + dark modes.
+# Streamlit reads this file automatically. Edit colors/fonts here, not in code.
+# Having both [theme.light] and [theme.dark] keeps the light/dark toggle in
+# the app's Settings menu.
+
+[theme]
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.875rem"
+baseFontSize = 15
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+baseRadius = "0.75rem"
+buttonRadius = "full"          # pill-shaped buttons
+showSidebarBorder = false
+linkUnderline = false
+metricValueFontWeight = 700
+paddingTop = "2rem"
+
+# --- Light mode -------------------------------------------------------------
+[theme.light]
+primaryColor = "#7C3AED"       # violet; dark enough for white button text
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F4FE"   # faint violet tint for cards/widgets
+textColor = "#1C1631"
+linkColor = "#6D28D9"
+borderColor = "#E7E3F7"
+codeBackgroundColor = "#F1EDFD"
+codeTextColor = "#5B21B6"
+violetColor = "#7C3AED"
+
+[theme.light.sidebar]
+backgroundColor = "#1E1B4B"    # deep indigo
+secondaryBackgroundColor = "#2E2A6B"
+codeBackgroundColor = "#2E2A6B"
+textColor = "#EEF2FF"
+codeTextColor = "#EEF2FF"
+borderColor = "#3F3A80"
+primaryColor = "#7C3AED"
+linkColor = "#C4B5FD"
+
+# --- Dark mode --------------------------------------------------------------
+[theme.dark]
+primaryColor = "#7C3AED"
+backgroundColor = "#0B0A14"
+secondaryBackgroundColor = "#17152A"   # lighter than the page, for cards
+textColor = "#F4F3FF"
+linkColor = "#C4B5FD"
+borderColor = "#2E2A4A"
+codeBackgroundColor = "#221F3D"
+codeTextColor = "#DDD6FE"
+violetColor = "#A78BFA"
+
+[theme.dark.sidebar]
+backgroundColor = "#120F2B"
+secondaryBackgroundColor = "#221E4A"
+codeBackgroundColor = "#221E4A"
+textColor = "#EEF2FF"
+codeTextColor = "#EEF2FF"
+borderColor = "#2F2A5E"
+primaryColor = "#7C3AED"
+linkColor = "#C4B5FD"

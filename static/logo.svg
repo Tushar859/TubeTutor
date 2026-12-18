@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="TubeTutor logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded "screen" -->
+  <rect x="4" y="10" width="56" height="44" rx="14" fill="url(#bg)"/>
+  <!-- Play triangle -->
+  <path d="M27 23.5 L43 32 L27 40.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Graduation cap perched on the top-right corner -->
+  <path d="M36 9 L50 3 L64 9 L50 15 Z" fill="#1E1B4B" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M42 11.5 V16 C42 18 58 18 58 16 V11.5 L50 15 Z" fill="#1E1B4B" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M62 9.5 V17" stroke="#FACC15" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="62" cy="18" r="1.8" fill="#FACC15"/>
+</svg>
